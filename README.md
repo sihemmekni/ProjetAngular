@@ -1,4 +1,23 @@
 # ProjetChahdSihem
+🏛️ Réservation de visites de monuments
+
+Application web permettant de découvrir des monuments et de réserver une visite en ligne, de la consultation du catalogue jusqu'à la confirmation de la réservation.
+
+Projet réalisé en binôme dans le cadre de la licence en Développement des Systèmes d'Information (ISET Charguia).
+
+📌 Fonctionnalités
+
+	•	Consulter les monuments : liste, détails, photos, horaires et tarifs.
+	•	Rechercher et filtrer : par nom, ville ou type de monument.
+	•	Réserver une visite : choix de la date, de l'horaire et du nombre de visiteurs.
+	•	Gérer mes réservations : consulter, modifier ou annuler une réservation.
+	•	Authentification : inscription et connexion des utilisateurs.
+	•	Espace administrateur : gestion des monuments et des réservations.
+
+🛠️ Technologies
+
+	•	Frontend : Angular, TypeScript, HTML, CSS
+	•	Backend / API : (à compléter : Node.js, Spring Boot, Firebase…)
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
 
